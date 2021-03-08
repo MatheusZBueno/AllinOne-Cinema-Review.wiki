@@ -1,5 +1,7 @@
 Welcome to the AllinOne-Cinema-Review wiki!
+
 Membros
+
 Matheus Zaneski Bueno: Estudante de ciência de computação na Universidade Presbiteriana Mackenzie, entusiasta de videogames e filmes e membro do laboratório de pesquisa JAS3 do Mackenzie.
 
 Katia Goldchleger: Estudante de ciência de computação na Universidade Presbiteriana Mackenzie, filha de pais russos, membro da equipe de vôlei da FCI. Hobbies: crossfit, leitura e música.
