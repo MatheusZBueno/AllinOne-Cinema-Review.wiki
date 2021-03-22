@@ -1,4 +1,4 @@
-# ## ## Welcome to the AllinOne-Cinema-Review wiki!
+Welcome to the AllinOne-Cinema-Review wiki!
 
 Membros
 
