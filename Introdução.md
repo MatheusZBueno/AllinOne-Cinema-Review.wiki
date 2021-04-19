@@ -1,0 +1,1 @@
+AllinOne-Cinema-Review é um site de review de filmes e séries, um site para jovens poderem procurar séries mais populares do momento, recomendações para amigos e muito mais.
