@@ -11,7 +11,7 @@
 
 * [CASOS DE USO](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Diagrama-de-Classes)
 
-* [DIAGRAMAS DE CLASSE]()
+* [DIAGRAMAS DE CLASSE](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Diagramas-de-classe)
 
 
 **ESPECIFICAÇÕES**
