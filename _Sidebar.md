@@ -8,8 +8,10 @@
 
 
 **DIAGRAMAS**
-
-*[CASOS DE USO]()
+*[CASOS DE USO](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Diagrama-de-Classes)
 
 *[DIAGRAMAS DE CLASSE]()
 
+
+**ESPECIFICAÇÕES**
+*[Especificação | UC001 Solicitar serviço]()
