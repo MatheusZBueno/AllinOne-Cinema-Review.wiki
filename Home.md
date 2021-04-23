@@ -1,12 +1,5 @@
-Welcome to the AllinOne-Cinema wiki!
+Welcome to the OMG We Fix Your House wiki!
 
-Membros:
-
-Katia Goldchleger: Estudante de ciência de computação na Universidade Presbiteriana Mackenzie, filha de pais russos, membro da equipe de vôlei da FCI. Hobbies: crossfit, leitura e música.
-
-Luana Braga: Estudante de ciência de computação na Universidade Presbiteriana Mackenzie, membro da liga acadêmica de IA e ciência de dados e integrante do Projeto Recicla MACK.
-
-Matheus Zaneski Bueno: Estudante de ciência de computação na Universidade Presbiteriana Mackenzie, entusiasta de videogames e filmes e membro do laboratório de pesquisa JAS3 do Mackenzie.
-
+![](https://imgur.com/ccHItXY.png)
 
 
