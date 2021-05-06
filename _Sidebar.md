@@ -9,7 +9,7 @@
 
 **DIAGRAMAS**
 
-* [CASOS DE USO](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Diagrama-de-Classes)
+* [CASOS DE USO](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Casos-de-Uso)
 
 * [DIAGRAMAS DE CLASSE](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Diagramas-de-classe)
 
