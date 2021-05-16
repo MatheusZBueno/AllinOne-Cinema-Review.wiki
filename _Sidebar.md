@@ -25,4 +25,4 @@
 
 **PROTÓTIPOS DE TELA**
 
-* [CADASTRO]()
+* [CADASTRO](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Prot%C3%B3tipo-de-Tela)
