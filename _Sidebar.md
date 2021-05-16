@@ -27,7 +27,5 @@
 
 * [ACESSO AO SITE](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Prot%C3%B3tipo-de-Tela:-Acesso-ao-site)
 * [PÁGINA PRINCIPAL]()
-* [MENU]()
 * [PERFIL DO PRESTADOR DE SERVIÇOS]()
 * [PERFIL DO CLIENTE]()
-* [PÁGINA DE FEEDBACK](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Prot%C3%B3tipo-de-Tela:-P%C3%A1gina-de-feedback)
