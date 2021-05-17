@@ -27,5 +27,5 @@
 
 * [ACESSO AO SITE](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Prot%C3%B3tipo-de-Tela-1)
 * [PÁGINA PRINCIPAL]()
-* [ANÁLISE DE PEDIDOS]()
+* [ANÁLISE DE PEDIDOS](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Prot%C3%B3tipo-de-Tela-3)
 * [DESCRIÇÃO DO SERVIÇO](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Prot%C3%B3tipo-de-Tela-2)
