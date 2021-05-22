@@ -36,3 +36,10 @@
 * [DIAGRAMA DE SEQUÊNCIA DA DESCRIÇÃO DO SERVIÇO](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Diagrama-de-sequ%C3%AAncia-2)
 * [DIAGRAMA DE SEQUÊNCIA DA ANÁLISE DE PEDIDOS](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Diagrama-de-sequ%C3%AAncia-3)
 * [DIAGRAMA DE SEQUÊNCIA DA PÁGINA PRINCIPAL](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Diagrama-de-sequ%C3%AAncia-4)
+
+**DIAGRAMAS DE SEQUÊNCIA DOS CASOS DE USO**
+
+* [DIAGRAMA DE SEQUÊNCIA DO CASO DE USO 1]()
+* [DIAGRAMA DE SEQUÊNCIA DO CASO DE USO 2]()
+* [DIAGRAMA DE SEQUÊNCIA DO CASO DE USO 3]()
+* [DIAGRAMA DE SEQUÊNCIA DO CASO DE USO 4]()
