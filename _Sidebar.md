@@ -33,6 +33,6 @@
 **DIAGRAMAS DE SEQUÊNCIA INICIAIS**
 
 * [DIAGRAMA DE SEQUÊNCIA DO ACESSO AO SITE](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Diagrama-de-sequ%C3%AAncia-1)
-* [DIAGRAMA DE SEQUÊNCIA DA DESCRIÇÃO DO SERVIÇO]()
-* [DIAGRAMA DE SEQUÊNCIA DA ANÁLISE DE PEDIDOS]()
-* [DIAGRAMA DE SEQUÊNCIA DA PÁGINA PRINCIPAL]()
+* [DIAGRAMA DE SEQUÊNCIA DA DESCRIÇÃO DO SERVIÇO](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Diagrama-de-sequ%C3%AAncia-2)
+* [DIAGRAMA DE SEQUÊNCIA DA ANÁLISE DE PEDIDOS](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Diagrama-de-sequ%C3%AAncia-3)
+* [DIAGRAMA DE SEQUÊNCIA DA PÁGINA PRINCIPAL](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Diagrama-de-sequ%C3%AAncia-4)
