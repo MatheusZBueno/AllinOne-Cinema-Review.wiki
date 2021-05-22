@@ -29,3 +29,10 @@
 * [DESCRIÇÃO DO SERVIÇO](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Prot%C3%B3tipo-de-Tela-2)
 * [ANÁLISE DE PEDIDOS](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Prot%C3%B3tipo-de-Tela-3)
 * [PÁGINA PRINCIPAL](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Prot%C3%B3tipo-de-Tela-4)
+
+**DIAGRAMAS DE SEQUÊNCIA INICIAIS**
+
+* [DIAGRAMA DE SEQUÊNCIA DO ACESSO AO SITE]()
+* [DIAGRAMA DE SEQUÊNCIA DA DESCRIÇÃO DO SERVIÇO]()
+* [DIAGRAMA DE SEQUÊNCIA DA ANÁLISE DE PEDIDOS]()
+* [DIAGRAMA DE SEQUÊNCIA DA PÁGINA PRINCIPAL]()
