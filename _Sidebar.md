@@ -39,7 +39,7 @@
 
 **DIAGRAMAS DE SEQUÊNCIA DOS CASOS DE USO**
 
-* [DIAGRAMA DE SEQUÊNCIA DO CASO DE USO 1]()
-* [DIAGRAMA DE SEQUÊNCIA DO CASO DE USO 2]()
-* [DIAGRAMA DE SEQUÊNCIA DO CASO DE USO 3]()
-* [DIAGRAMA DE SEQUÊNCIA DO CASO DE USO 4]()
+* [DIAGRAMA DE SEQUÊNCIA DO CASO DE USO 1](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Diagrama-de-Sequ%C3%AAncia-do-Caso-de-Uso-1)
+* [DIAGRAMA DE SEQUÊNCIA DO CASO DE USO 2](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Diagrama-de-Sequ%C3%AAncia-do-Caso-de-Uso-2)
+* [DIAGRAMA DE SEQUÊNCIA DO CASO DE USO 3](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Diagrama-de-Sequ%C3%AAncia-do-Caso-de-Uso-3)
+* [DIAGRAMA DE SEQUÊNCIA DO CASO DE USO 4](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Diagrama-de-Sequ%C3%AAncia-do-Caso-de-Uso-4)
