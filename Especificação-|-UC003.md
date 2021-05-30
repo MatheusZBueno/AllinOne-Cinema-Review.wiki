@@ -1,7 +1,7 @@
 Caso de Uso - SITE
 
-![](https://imgur.com/MMgZEl3.png)
+![](https://i.imgur.com/u1wLpcD.png)
 
-![](https://imgur.com/l3yDjmo.png)
+![](https://i.imgur.com/J5aI1h6.png)
 
-![](https://imgur.com/ZXE3XSd.png)
+![](https://i.imgur.com/AkjIiUb.png)
