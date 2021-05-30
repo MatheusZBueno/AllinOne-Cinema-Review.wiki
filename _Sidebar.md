@@ -18,7 +18,7 @@
 
 * [Especificação | UC001 CLIENTE](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Especifica%C3%A7%C3%A3o-%7C-CLIENTE)
 
-* [Especificação | UC002 PRESTADOR DE SERVIÇO](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Especifica%C3%A7%C3%A3o-%7C-UC002)
+* [Especificação | UC002 PRESTADOR DE SERVIÇO](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Especifica%C3%A7%C3%A3o-%7C-PRESTADOR-DE-SERVI%C3%87OS)
 
 * [Especificação | UC003 SITE](https://github.com/MatheusZBueno/AllinOne-Cinema-Review/wiki/Especifica%C3%A7%C3%A3o-%7C-UC003)
 
